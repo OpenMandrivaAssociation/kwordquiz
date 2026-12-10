@@ -5,7 +5,7 @@
 
 Summary:	A general purpose flash card program
 Name:		kwordquiz
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
