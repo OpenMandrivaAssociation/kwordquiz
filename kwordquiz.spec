@@ -21,6 +21,7 @@ BuildRequires:	%mklibname -d KEduVocDocument6
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KF6I18n)
 BuildRequires:	cmake(KF6Crash)
+BuildRequires:	cmake(KF6DBusAddons)
 BuildRequires:	cmake(KF6Sonnet)
 BuildRequires:	cmake(KF6Config)
 BuildRequires:	cmake(KF6ConfigWidgets)
